@@ -1,0 +1,22 @@
+# Credenciales locales (nunca versionar)
+secrets.h
+
+# Godot 4
+.godot/
+godot/.godot/
+godot/build/
+export_presets.cfg
+
+# Arduino / artefactos de compilación
+build/
+firmware/esp32_server/build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
